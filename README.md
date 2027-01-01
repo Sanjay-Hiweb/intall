@@ -2,6 +2,8 @@
 
 A single-page architectural web application that generates parametric floor plans based on plot dimensions and user requirements. Viewable in both responsive 2D blueprint and interactive 3D perspective, featuring municipal building code compliance auditing, bill of materials (BOM) cost estimation, and local SQLite plan persistence.
 
+![Intall 3D residential design view](screenshots/07_3d_elevated_iso.png)
+
 ## Features
 - **Parametric Plot & Requirements Input**: Custom width, length, BHK count, architectural styles, and directional facing.
 - **Interactive 2D Blueprint & 3D Orbit View**: Rendered using Three.js with real-time room and wall geometry scaling.
